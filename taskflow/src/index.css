@@ -1,0 +1,7 @@
+/* DESIGN: Base global limpa para manter contraste e legibilidade no caderno digital. */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+html { background: #f7f3ea; }
+body { margin: 0; min-width: 320px; font-family: "Manrope", Arial, sans-serif; }
+body, button, input, select { -webkit-font-smoothing: antialiased; }
+::selection { background: #e26b4d; color: #fff; }
